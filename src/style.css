@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #d3d3d3;
+}
+
+img {
+  display: flex;
+  align-items: center;
+}
+
+h1 {
+  color: blueviolet;
+  font-size: 50px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.search {
+  display: flex;
+  align-items: center;
+  border: 1px solid #00000006;
+  background-color: #c0c0c0;
+  width: 400px;
+  margin: 20px auto;
+  border-radius: 30px;
+  padding: 5px 10px;
+  color: #808080;
+}
+
+#searchInput {
+  padding: 8px;
+  border: none;
+  background-color: transparent;
+  width: 100%;
+  outline: none;
+}
+.search label {
+  height: 20px;
+}
+
+/* Thumbnail styling */
+.thumbnail {
+  display: block;
+  max-width: 150px;
+  height: auto;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* Center viewport helper */
+html,
+body {
+  height: 100%;
+}
+.center-viewport {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 9999;
+}
+.center-viewport[hidden] {
+  display: none;
+}
+.center-content {
+  padding: 20px;
+  max-width: 95%;
+  max-height: 95%;
+}
+.center-content img {
+  display: block;
+  max-width: 90vw;
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+  border-radius: 4px;
+}
+
+@media screen and (max-width: 768px) {
+  .center-viewport {
+    width: 100%;
+    flex-direction: column;
+  }
+}
